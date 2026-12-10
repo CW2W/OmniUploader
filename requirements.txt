@@ -1,0 +1,17 @@
+# OmniUploader — runtime dependencies
+
+# Social / Uploaders
+tweepy>=4.14
+telethon>=1.34
+
+# Data / Spreadsheet I/O
+openpyxl>=3.1
+gspread>=6.0
+
+# Browser automation (TikTok / X.com fallback)
+playwright>=1.40
+
+# Desktop UI
+PySide6>=6.6
+
+# Note: After pip install run: python -m playwright install chromium

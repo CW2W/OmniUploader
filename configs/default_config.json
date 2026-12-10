@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "description": "OmniUploader main configuration",
+  "llm_director": {
+    "api_base": "http://localhost:1234/v1",
+    "model": null,
+    "api_key": "lm-studio",
+    "provider": "LM Studio (local)"
+  },
+  "paths": {
+    "raw_streams": "C:\\path\to\raw_streams",
+    "ready_to_upload": "C:\\path\to\ready_to_upload",
+    "workbench": "C:\\path\to\\workbench"
+  }
+}

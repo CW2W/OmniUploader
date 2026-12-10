@@ -1,0 +1,1 @@
+"""storage — хранилище данных OmniUploader."""

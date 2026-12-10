@@ -1,0 +1,92 @@
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# === Виртуальные окружения ===
+.venv/
+venv/
+ENV/
+env/
+
+# === Зависимости ===
+*.whl
+*.tar.gz
+*.zip
+
+# === Локальные данные и секреты ===
+configs/profiles.json
+configs/*.local.json
+configs/secrets/
+secrets/
+*.token
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+client_secret*.json
+token_*.json
+*_token.json
+*token*.json
+oauth_*.json
+
+# === Браузерные данные ===
+browser_data_*/
+profiles/
+profiles_core/profiles/
+
+# === Базы данных ===
+*.db
+*.sqlite
+*.sqlite3
+upload_history.db
+
+# === Временные файлы ===
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# === Логи ===
+*.log
+logs/
+
+# === Операционные файлы ===
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# === IDE ===
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# === Прочее ===
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.xlsx
+*.xls
+*.csv
+media/
+downloads/
+tmp/
+temp/
+output/
