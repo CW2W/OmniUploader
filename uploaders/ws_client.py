@@ -14,7 +14,7 @@ Sprint 5 — OmniUploader
   - ping/pong; close.
 
 Использование:
-    ws = WebSocketClient("127.0.0.1", 9222, "/devtools/page/XXXX")
+    ws = WebSocketClient("127.0.0.1", 9222, "/devtools/page/YOUR_PAGE_ID")
     ws.connect()
     ws.send(json.dumps({...}))
     msg = ws.recv(timeout=10)   # dict, если JSON-текст
