@@ -6,7 +6,7 @@ yt_oauth_setup.py — OAuth2 авторизация YouTube для OmniUploader.
 HTTP-сервер на порту 6823 для получения authorization code.
 
 Запуск:
-    .venv/Scripts/python.exe yt_oauth_setup.py --profile dukhovny_main
+    .venv/Scripts/python.exe yt_oauth_setup.py --profile my_profile
 
 После успешной авторизации токен сохраняется в:
     profiles/<profile_id>/token_yt_main.json

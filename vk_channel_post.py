@@ -1,8 +1,8 @@
 """CLI: публикация поста в канал VK через браузерную автоматизацию.
 
 Примеры:
-  .venv\Scripts\python.exe vk_channel_post.py --channel -243432362 --text "привет"
-  .venv\Scripts\python.exe vk_channel_post.py --channel -243432362 --text "отложка" --publish "2026-12-10 12:00"
+  .venv\Scripts\python.exe vk_channel_post.py --channel -000000000 --text "привет"
+  .venv\Scripts\python.exe vk_channel_post.py --channel -000000000 --text "отложка" --publish "2026-12-10 12:00"
 """
 import argparse
 import json
